@@ -1,0 +1,181 @@
+{
+  "branding": {
+    "colorScheme": "light",
+    "fonts": [
+      {
+        "family": "Poppins",
+        "role": "body"
+      }
+    ],
+    "colors": {
+      "primary": "#235FC7",
+      "secondary": "#F93262",
+      "accent": "#006DFF",
+      "background": "#FFFFFF",
+      "textPrimary": "#006DFF",
+      "link": "#006DFF"
+    },
+    "typography": {
+      "fontFamilies": {
+        "primary": "Poppins",
+        "heading": "Poppins"
+      },
+      "fontStacks": {
+        "heading": [
+          "acumin-pro"
+        ],
+        "body": [
+          "sans-serif"
+        ],
+        "paragraph": [
+          "Poppins"
+        ]
+      },
+      "fontSizes": {
+        "h1": "66.4px",
+        "h2": "46.24px",
+        "body": "36.16px"
+      }
+    },
+    "spacing": {
+      "baseUnit": 4,
+      "borderRadius": "0px"
+    },
+    "components": {
+      "input": {
+        "background": "#FAFAFA",
+        "textColor": "#000000",
+        "borderColor": "#000000",
+        "borderRadius": "0px",
+        "borderRadiusCorners": {
+          "topLeft": "0px",
+          "topRight": "0px",
+          "bottomRight": "0px",
+          "bottomLeft": "0px"
+        },
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 1px"
+      },
+      "buttonPrimary": {
+        "background": "#235FC7",
+        "textColor": "#FFFFFF",
+        "borderRadius": "0px",
+        "borderRadiusCorners": {
+          "topLeft": "0px",
+          "topRight": "0px",
+          "bottomRight": "0px",
+          "bottomLeft": "0px"
+        },
+        "shadow": "none"
+      },
+      "buttonSecondary": {
+        "background": "#F3F3F3",
+        "textColor": "#111111",
+        "borderRadius": "4px",
+        "borderRadiusCorners": {
+          "topLeft": "4px",
+          "topRight": "4px",
+          "bottomRight": "4px",
+          "bottomLeft": "4px"
+        },
+        "shadow": "none"
+      }
+    },
+    "images": {
+      "logo": "https://images.squarespace-cdn.com/content/v1/6535a9c5be4b20638725dbf8/7cb7e26c-7f08-4a61-809f-e8dce7aa273e/GordonElectrical_logo.jpg?format=1500w",
+      "favicon": "https://images.squarespace-cdn.com/content/v1/6535a9c5be4b20638725dbf8/5212090b-096d-4edb-9a7c-1b0337dfcaef/favicon.ico?format=100w",
+      "ogImage": "http://static1.squarespace.com/static/6535a9c5be4b20638725dbf8/t/6535edfbb6b9412a3abf8a7d/1698033147869/GordonElectrical_logo.jpg?format=1500w",
+      "logoHref": "/",
+      "logoAlt": "Gordon Electrical"
+    },
+    "__llm_logo_reasoning": {
+      "selectedIndex": 1,
+      "reasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and matches the brand name 'Gordon Electrical'.",
+      "confidence": 0.9,
+      "source": "llm"
+    },
+    "__llm_button_reasoning": {
+      "primary": {
+        "index": 0,
+        "text": "Get a Quote",
+        "reasoning": "Button #0 ('Get a Quote') is likely the primary CTA due to its action-oriented text and vibrant brand color (#235FC7), which aligns with the site's primary color."
+      },
+      "secondary": {
+        "index": 7,
+        "text": "Load More",
+        "reasoning": "Button #7 ('Load More') is selected as secondary because it has a different background color (#F3F3F3) and serves a less prominent function."
+      },
+      "confidence": 0.95
+    },
+    "personality": {
+      "tone": "professional",
+      "energy": "medium",
+      "targetAudience": "homeowners and businesses in need of electrical services"
+    },
+    "designSystem": {
+      "framework": "custom",
+      "componentLibrary": ""
+    },
+    "confidence": {
+      "buttons": 0.95,
+      "colors": 0.9,
+      "overall": 0.925
+    },
+    "__llm_metadata": {
+      "logoSelection": {
+        "llmCalled": true,
+        "llmSucceeded": true,
+        "finalSource": "llm",
+        "rawLogoSelection": {
+          "selectedLogoIndex": 0,
+          "selectedLogoReasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and matches the brand name 'Gordon Electrical'.",
+          "confidence": 0.9
+        }
+      },
+      "buttonClassification": {
+        "llmCalled": true,
+        "llmSucceeded": true
+      }
+    },
+    "brandName": "Gordon Electrical",
+    "logo": "https://images.squarespace-cdn.com/content/v1/6535a9c5be4b20638725dbf8/7cb7e26c-7f08-4a61-809f-e8dce7aa273e/GordonElectrical_logo.jpg?format=1500w"
+  },
+  "metadata": {
+    "twitter:title": "Expert Electrical Solutions in Brisbane at Gordon Electrical",
+    "twitter:description": "Get expert electrical solutions in Brisbane at Gordon Electrical! Contact us for the best maintenance and installations of general appliances & smoke alarms.",
+    "ogUrl": "https://www.gordonelectrical.com.au",
+    "image": "http://static1.squarespace.com/static/6535a9c5be4b20638725dbf8/t/6535edfbb6b9412a3abf8a7d/1698033147869/GordonElectrical_logo.jpg?format=1500w",
+    "ogDescription": "Get expert electrical solutions in Brisbane at Gordon Electrical! Contact us for the best maintenance and installations of general appliances & smoke alarms.",
+    "og:description": "Get expert electrical solutions in Brisbane at Gordon Electrical! Contact us for the best maintenance and installations of general appliances & smoke alarms.",
+    "ogSiteName": "Gordon Electrical",
+    "og:title": "Expert Electrical Solutions in Brisbane at Gordon Electrical",
+    "thumbnailUrl": "http://static1.squarespace.com/static/6535a9c5be4b20638725dbf8/t/6535edfbb6b9412a3abf8a7d/1698033147869/GordonElectrical_logo.jpg?format=1500w",
+    "og:image:width": "1500",
+    "twitter:url": "https://www.gordonelectrical.com.au",
+    "description": "Get expert electrical solutions in Brisbane at Gordon Electrical! Contact us for the best maintenance and installations of general appliances & smoke alarms., Get expert electrical solutions in Brisbane at Gordon Electrical! Contact us for the best maintenance and installations of general appliances & smoke alarms. ",
+    "twitter:card": "summary",
+    "og:image": "http://static1.squarespace.com/static/6535a9c5be4b20638725dbf8/t/6535edfbb6b9412a3abf8a7d/1698033147869/GordonElectrical_logo.jpg?format=1500w",
+    "og:type": "website",
+    "twitter:image": "http://static1.squarespace.com/static/6535a9c5be4b20638725dbf8/t/6535edfbb6b9412a3abf8a7d/1698033147869/GordonElectrical_logo.jpg?format=1500w",
+    "google-site-verification": "S5aZHYvxqFgXVAbEjk9X2jj0XS0qWNbF9Lr3WEseNwo",
+    "og:image:height": "500",
+    "url": "https://www.gordonelectrical.com.au/home",
+    "language": "en-AU",
+    "title": "Expert Electrical Solutions in Brisbane at Gordon Electrical",
+    "ogTitle": "Expert Electrical Solutions in Brisbane at Gordon Electrical",
+    "name": "Expert Electrical Solutions in Brisbane at Gordon Electrical",
+    "ogImage": "http://static1.squarespace.com/static/6535a9c5be4b20638725dbf8/t/6535edfbb6b9412a3abf8a7d/1698033147869/GordonElectrical_logo.jpg?format=1500w",
+    "og:url": "https://www.gordonelectrical.com.au",
+    "og:site_name": "Gordon Electrical",
+    "viewport": "width=device-width, initial-scale=1",
+    "favicon": "https://images.squarespace-cdn.com/content/v1/6535a9c5be4b20638725dbf8/5212090b-096d-4edb-9a7c-1b0337dfcaef/favicon.ico?format=100w",
+    "scrapeId": "01a05423-1fcc-76bd-979e-f09f74adee19",
+    "sourceURL": "https://www.gordonelectrical.com.au/home",
+    "statusCode": 200,
+    "contentType": "text/html;charset=utf-8",
+    "timezone": "America/New_York",
+    "proxyUsed": "basic",
+    "indexId": "527b8653-9b73-47f6-910b-d253bf89c7a7",
+    "creditsUsed": 1,
+    "concurrencyLimited": false
+  }
+}
